@@ -99,9 +99,3 @@ The dataset contains **50,000 records** with the following fields:
 
 **Taniyah Payton**  
 [GitHub](https://github.com/tapay9) • [LinkedIn](www.linkedin.com/in/taniyah-payton-3aa217381)
-
----
-
-## 📸 Screenshot
-
-> Add a screenshot of your dashboard here by dragging an image into this file on GitHub
